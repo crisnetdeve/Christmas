@@ -1,3 +1,3 @@
-module github.com/Cristiano67867/christmas
+module github.com/crisnetdev2/christmas
 
 go 1.25.0

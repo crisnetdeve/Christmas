@@ -3,8 +3,8 @@ package handlers
 import (
 	"net/http"
 	"encoding/json"
-	"github.com/Cristiano67867/christmas/models"
-	"github.com/Cristiano67867/christmas/utils"
+	"github.com/crisnetdev2/christmas/models"
+	"github.com/crisnetdev2/christmas/utils"
 )
 
 func HandlerCommentRouter(w http.ResponseWriter, r *http.Request) {

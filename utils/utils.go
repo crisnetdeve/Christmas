@@ -3,7 +3,7 @@ package utils
 import (
 	"os"
 	"encoding/json"
-	"github.com/Cristiano67867/christmas/models"
+	"github.com/crisnetdev2/christmas/models"
 )
 
 const filename string = "./comments.json"

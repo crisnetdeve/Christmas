@@ -1,4 +1,9 @@
-const timeAlv = new Date("Jan 1, 2026 00:00:00").getTime();
+const nextYear = new Date().getFullYear() + 1;
+
+const timeAlv = new Date(`Jan 1, ${nextYear} 00:00:00`).getTime();
+
+document.getElementById("year-text").textContent = nextYear.toString();
+document.getElementById("year-text2").textContent = nextYear.toString();
 
 const interval = setInterval(() => {
     const actualData = new Date().getTime();

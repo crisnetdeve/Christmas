@@ -4,7 +4,7 @@ import (
 	"os"
 	"log"
 	"net/http"
-	"github.com/Cristiano67867/christmas/handlers"
+	"github.com/crisnetdev2/christmas/handlers"
 )
 
 const filename string = "./comments.json"
